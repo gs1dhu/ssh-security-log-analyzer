@@ -1,0 +1,6 @@
+SSH SECURITY MONITORING REPORT
+==================================================
+MEDIUM: Repeated failed logins from 192.0.2.10
+HIGH: Successful login after repeated failures from 192.0.2.10 (user: admin)
+==================================================
+Total alerts: 2

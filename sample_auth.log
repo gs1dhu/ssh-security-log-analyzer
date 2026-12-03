@@ -1,0 +1,7 @@
+Dec 03 09:00:01 server sshd: Accepted publickey for developer from 203.0.113.20 port 54001 ssh2
+Dec 03 09:01:22 server sshd: Failed password for admin from 192.0.2.10 port 54321 ssh2
+Dec 03 09:01:25 server sshd: Failed password for root from 192.0.2.10 port 54322 ssh2
+Dec 03 09:01:28 server sshd: Failed password for admin from 192.0.2.10 port 54323 ssh2
+Dec 03 09:02:11 server sshd: Failed password for test from 198.51.100.5 port 54111 ssh2
+Dec 03 09:02:30 server sshd: Accepted password for admin from 192.0.2.10 port 54324 ssh2
+Dec 03 09:03:11 server sshd: Accepted publickey for developer from 203.0.113.20 port 54002 ssh2

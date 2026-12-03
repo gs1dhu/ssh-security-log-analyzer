@@ -1,0 +1,12 @@
+test_empty_log (test_ssh_log_analyzer.TestSSHLogAnalyzer.test_empty_log) ... ok
+test_malformed_log (test_ssh_log_analyzer.TestSSHLogAnalyzer.test_malformed_log) ... ok
+test_normal_login (test_ssh_log_analyzer.TestSSHLogAnalyzer.test_normal_login) ... ok
+test_potential_account_compromise (test_ssh_log_analyzer.TestSSHLogAnalyzer.test_potential_account_compromise) ... ok
+test_repeated_failures (test_ssh_log_analyzer.TestSSHLogAnalyzer.test_repeated_failures) ... ok
+test_single_failed_login (test_ssh_log_analyzer.TestSSHLogAnalyzer.test_single_failed_login) ... ok
+test_unrelated_ip_addresses (test_ssh_log_analyzer.TestSSHLogAnalyzer.test_unrelated_ip_addresses) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.002s
+
+OK
